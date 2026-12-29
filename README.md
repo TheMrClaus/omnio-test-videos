@@ -18,6 +18,11 @@ We made the clip ourselves with ffmpeg; it contains no third-party footage or au
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 The on-screen text is drawn with DejaVu Sans Mono.
 
+## Sound pair
+
+`pair/`: made by us with ffmpeg and released under CC0 1.0: 30 s of a test picture (640x360, H.264) in MKV with
+either a 440 Hz tone or silence, as AC-3 5.1 (`tone-ac3.mkv`, `silence-ac3.mkv`) or as AAC stereo (the `-aac` two).
+
 ## Twenty MKV files
 
 In the release [`test-files-1`](https://github.com/TheMrClaus/omnio-test-videos/releases/tag/test-files-1),
