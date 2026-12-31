@@ -1,0 +1,31 @@
+{
+ "streams": [
+  {
+   "name": "Omnio test",
+   "title": "TPB.AFK.The.Pirate.Bay.Away.from.Keyboard.2013.2160p.WEB-DL.H264.mp4",
+   "infoHash": "43519d14444904f6015e1a0d92018068fb0a49fa",
+   "behaviorHints": {
+    "filename": "TPB.AFK.The.Pirate.Bay.Away.from.Keyboard.2013.2160p.WEB-DL.H264.mp4",
+    "videoSize": 2067432518
+   }
+  },
+  {
+   "name": "Omnio test",
+   "title": "TPB.AFK.The.Pirate.Bay.Away.from.Keyboard.2013.2160p.WEB-DL.H264.mp4",
+   "infoHash": "e75a1a6b922815d64cfa9b8904208d3a85143495",
+   "behaviorHints": {
+    "filename": "TPB.AFK.The.Pirate.Bay.Away.from.Keyboard.2013.2160p.WEB-DL.H264.mp4",
+    "videoSize": 1967432518
+   }
+  },
+  {
+   "name": "Omnio test",
+   "title": "TPB.AFK.The.Pirate.Bay.Away.from.Keyboard.2013.1080p.WEB-DL.H264.mp4",
+   "infoHash": "33c695110b04c2bf749cf16b56d65242a44da557",
+   "behaviorHints": {
+    "filename": "TPB.AFK.The.Pirate.Bay.Away.from.Keyboard.2013.1080p.WEB-DL.H264.mp4",
+    "videoSize": 1467432518
+   }
+  }
+ ]
+}

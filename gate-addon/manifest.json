@@ -1,0 +1,10 @@
+{
+ "id": "tv.omnio.gate-f1",
+ "version": "1.0.0",
+ "name": "Omnio test add-on",
+ "description": "A test: answers for one free film only. Two of its rows hold no video.",
+ "resources": ["stream"],
+ "types": ["movie"],
+ "idPrefixes": ["tt"],
+ "catalogs": []
+}
