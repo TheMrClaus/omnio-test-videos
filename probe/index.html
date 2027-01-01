@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src data:; connect-src 'self'; media-src 'self' blob:; require-trusted-types-for 'script'; trusted-types default">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omnio test page</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="page.css">
+<script type="module" src="trust.js"></script>
+<script type="module" src="page.js"></script>
+<h1>Omnio test page</h1>
+<p>Turn the volume up. Press the buttons from 1 to 8, in order, and answer yes or no under each one.</p>
+<div id="box"><div id="stage"></div><div id="drawn"></div><button id="close">Close full screen</button></div>
+<div id="steps"></div>
+<h2>Result</h2>
+<p>At the end, press Copy result and send us the text.</p>
+<button id="copy">Copy result</button>
+<textarea id="out" readonly rows="14"></textarea>
+</html>
